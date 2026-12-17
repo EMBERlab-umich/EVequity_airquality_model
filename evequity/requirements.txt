@@ -1,0 +1,11 @@
+numpy
+pandas
+pyarrow
+geopandas
+shapely>=2
+pyproj
+scipy
+matplotlib
+requests
+polyline
+statsmodels
